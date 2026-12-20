@@ -13,8 +13,22 @@ To write a Python program to check whether the string `"google"` is a **palindro
 
 ## 🧾 Program
 
-Add code here
+s = "google"
+
+rev = s[::-1]
+
+if s == rev:
+   
+    print("Palindrome")
+
+else:
+
+    print("Not Palindrome")
 
 ## Output
 
+Not Palindrome
+
 ## Result
+
+program has been executed successfully
